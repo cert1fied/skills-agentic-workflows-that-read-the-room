@@ -17,6 +17,7 @@ network:
     - copilot
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch: {}
@@ -33,17 +34,19 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and `site/content/github-info.md` before making changes.
-Then use web-fetch to read both:
+Then use web-fetch to read all three sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Choose only recent, verified updates that help developers learn GitHub faster
 and fit the existing page. Keep summaries short and practical, avoid duplicating
-existing content, and cite the exact GitHub Blog or Changelog source link for
-each addition. Preserve the page's existing structure and editorial angle.
+existing content, and cite the exact source link for each addition. Sources may
+be GitHub Blog, Changelog, or Awesome Copilot workflows. Preserve the page's
+existing structure and editorial angle.
 
-Edit only `site/content/github-info.md`. If neither source has a useful new
+Edit only `site/content/github-info.md`. If none of the sources has a useful new
 update, leave the file unchanged and call `noop` with a brief reason. If a
 required file or source cannot be read, do not guess or fabricate details; use
 `report_incomplete` instead.
