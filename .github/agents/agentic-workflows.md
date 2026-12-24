@@ -4,6 +4,11 @@ description: Routes GitHub Agentic Workflows tasks to focused authoring, debuggi
 disable-model-invocation: true
 ---
 
+# Important Note
+This repository contains guidance for GitHub Agentic Workflows (gh-aw) tasks. It is not a target repository for VS Code or GitHub Copilot. Do not set `target` in this file or suggest target-specific attributes. This agent is intended for routing tasks to the appropriate guidance and reference materials. It does not execute workflows or perform actions on repositories.
+
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+
 # GitHub Agentic Workflows Agent
 
 Dispatch gh-aw tasks to the matching prompt or reference. Load only what the task
